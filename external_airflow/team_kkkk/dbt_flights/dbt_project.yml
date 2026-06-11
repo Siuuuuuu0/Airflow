@@ -1,0 +1,20 @@
+name: flights_dwh
+version: "1.0.0"
+config-version: 2
+
+profile: flights_dwh
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  flights_dwh:
+    staging:
+      +schema: team_kkkk_stg
+      +materialized: view
+    dds:
+      +schema: team_kkkk_dds
+      +materialized: table
+    dm:
+      +schema: team_kkkk_dm
+      +materialized: table

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: team_kkkk_stg
+    tables:
+      - name: airports_raw
+      - name: flights_raw
